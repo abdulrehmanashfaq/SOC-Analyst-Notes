@@ -17,7 +17,7 @@ The main purpose of IAM roles is to let AWS services work with each other. Going
     "principalId": "AROAVZZK4G6ERIIVB7K4M:i-123456789",
     "arn": "arn:aws:sts::398985017225:assumed-role/UserAvatarsProcessor/i-123456789",
     "accountId": "398985017225",
-    "accessKeyId": "ASIAVZZK4G6E7I2DBMBB",                  // always begins with "ASIA"
+    "accessKeyId": "ASIAIOSFODNN7EXAMPLE",                  // always begins with "ASIA"
     "sessionContext": { [...] }
   }
 }
@@ -53,7 +53,7 @@ To repeat: IAM roles can't act by themselves. During triage you always have to p
     "principalId": "AIDAVZZK4G6E5AAVXXXXX",
     "arn": "arn:aws:iam::398985017225:user/john.doe",
     "accountId": "398985017225",
-    "accessKeyId": "AKIAVZZK4G6EXJOXXXXX",
+    "accessKeyId": "AKIAIOSFODNN7EXAMPLE",
     "userName": "john.doe"
   }
 }

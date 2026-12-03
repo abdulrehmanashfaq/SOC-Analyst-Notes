@@ -35,8 +35,8 @@ To use AWS from code (Python SDK) or from a terminal (CLI), you need **AWS acces
 
 ```text
 admin@it-srv:~$ aws configure                           # set up the access key
-AWS Access Key ID [None]: AKIAVZZK4G6ETIOB7S7I
-AWS Secret Access Key [None]: WzHnzY2hj2UI[...]
+AWS Access Key ID [None]: AKIAIOSFODNN7EXAMPLE
+AWS Secret Access Key [None]: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
 admin@it-srv:~$ aws s3 ls                               # list every S3 bucket
 2025-12-09 20:30:30 aws-cloudtrail-logs
 2024-11-24 17:41:10 thm-db-backups

@@ -143,9 +143,9 @@ The Kerberos ticketing protocol relies on two foundational design properties tha
    - Because the KDC sends encrypted tickets directly to the client machine, an attacker who intercepts or requests these tickets can take the encrypted ciphertext offline and perform dictionary or brute-force attacks against the underlying encryption key.
 
 2. **The Two Fundamental "Roasting" Attacks:**
-   - **Pre-Authentication Bypass $\rightarrow$ [AS-REP Roasting](file:///home/abdulrehman/Cyber-Material/Cyber-Fundamental/Active%20Directory%20for%20SOC/AS-REP%20Roasting.md):**
+   - **Pre-Authentication Bypass $\rightarrow$ [AS-REP Roasting](AS-REP%20Roasting.md):**
      If an account has `Do not require Kerberos preauthentication` set, anyone can send an `AS-REQ` with just a username and receive an `AS-REP` encrypted with that user's password hash.
-   - **Service Ticket Abuse $\rightarrow$ [Kerberoasting](file:///home/abdulrehman/Cyber-Material/Cyber-Fundamental/Active%20Directory%20for%20SOC/Kerberoasting.md):**
+   - **Service Ticket Abuse $\rightarrow$ [Kerberoasting](Kerberoasting.md):**
      Any valid domain user can request a TGS Service Ticket for any registered SPN. The returned ticket is encrypted with that service account's password hash.
 
 ```text
@@ -181,6 +181,6 @@ When monitoring ticket activity across Domain Controllers and member servers, SO
 ---
 
 ## 6. Further Reading & Dedicated Guides
-- **[AS-REP Roasting Deep Dive](file:///home/abdulrehman/Cyber-Material/Cyber-Fundamental/Active%20Directory%20for%20SOC/AS-REP%20Roasting.md):** Attack mechanics, `Pre_Authentication_Type=0` detection, behavioral anomalies (`4768` followed by silence), and hunting queries.
-- **[Kerberoasting Deep Dive](file:///home/abdulrehman/Cyber-Material/Cyber-Fundamental/Active%20Directory%20for%20SOC/Kerberoasting.md):** SPN enumeration, encryption downgrade to RC4 (`0x17`), hash extraction, Event 4769 monitoring, and gMSA defenses.
+- **[AS-REP Roasting Deep Dive](AS-REP%20Roasting.md):** Attack mechanics, `Pre_Authentication_Type=0` detection, behavioral anomalies (`4768` followed by silence), and hunting queries.
+- **[Kerberoasting Deep Dive](Kerberoasting.md):** SPN enumeration, encryption downgrade to RC4 (`0x17`), hash extraction, Event 4769 monitoring, and gMSA defenses.
 

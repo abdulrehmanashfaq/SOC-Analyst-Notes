@@ -1,4 +1,4 @@
-# Cyber-Fundamental
+# SOC Analyst Notes
 
 Learning about cyber security fundamentals and related projects, with a focus on SOC (Security Operations Center) analysis: network attacks, phishing, Windows logging, SIEM, Active Directory, Microsoft 365 and cloud security.
 
